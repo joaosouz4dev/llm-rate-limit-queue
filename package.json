@@ -1,0 +1,16 @@
+{
+  "name": "llm-rate-limit-queue",
+  "version": "1.0.0",
+  "description": "Cliente de API de LLM com token bucket, fila de prioridade e retry com backoff que respeita o Retry-After",
+  "type": "module",
+  "main": "src/dispatcher.js",
+  "scripts": {
+    "example": "node example.js"
+  },
+  "keywords": ["llm", "rate-limit", "token-bucket", "priority-queue", "backoff", "jitter", "429"],
+  "author": "João Victor Souza",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
